@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Responsive student records manager demo for Week 2 web development.">
+  <title>Student Records Manager | Week 2</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<header><nav class="navbar navbar-expand-lg bg-white shadow-sm"><div class="container">
+  <a class="navbar-brand text-dark" href="index.html"><span class="brand-mark">SR</span>Student Records</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link active" href="index.html">Dashboard</a></li><li class="nav-item"><a class="nav-link" href="add-student.html">Add Student</a></li></ul></div>
+</div></nav></header>
+<main class="container py-4 py-lg-5">
+  <section class="hero mb-4 mb-lg-5"><div class="row align-items-center"><div class="col-lg-8"><span class="badge text-bg-light mb-3">WEEK 2 WEB PROJECT</span><h1 class="display-5 fw-bold">Student Records Manager</h1><p class="lead mb-0">A simple, responsive interface to add, view, edit and delete student details. Built with HTML, CSS, Bootstrap and JavaScript.</p></div><div class="col-lg-4 text-lg-end mt-4 mt-lg-0"><a class="btn btn-light btn-lg" href="add-student.html">＋ Add Student</a></div></div></section>
+  <div id="message"></div>
+  <section class="row g-3 mb-4"><div class="col-12 col-md-4"><article class="card p-4"><div class="text-secondary">Total Students</div><div class="stat-number" id="totalStudents">0</div></article></div><div class="col-12 col-md-4"><article class="card p-4"><div class="text-secondary">Records Displayed</div><div class="stat-number" id="shownStudents">0</div></article></div><div class="col-12 col-md-4"><article class="card p-4"><div class="text-secondary">Project Technology</div><div class="stat-number fs-4">HTML · CSS · Bootstrap</div></article></div></section>
+  <section class="card p-3 p-md-4"><div class="d-flex flex-column flex-md-row justify-content-between gap-3 mb-3"><div><h2 class="h4 page-heading mb-1">Student Directory</h2><p class="text-secondary mb-0">Manage your student records below.</p></div><div class="col-md-4"><label class="visually-hidden" for="searchInput">Search students</label><input id="searchInput" class="form-control" type="search" placeholder="Search name, email, course…"></div></div>
+  <div class="table-responsive"><table class="table table-hover mb-0"><thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Course</th><th>Department</th><th>Actions</th></tr></thead><tbody id="studentRows"><tr><td colspan="6">Loading records…</td></tr></tbody></table></div></section>
+</main>
+<footer class="container py-4 text-center small">Week 2 Student Project · HTML5, CSS3, Bootstrap 5 & JavaScript</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="js/app.js"></script>
+</body></html>
