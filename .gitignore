@@ -1,0 +1,12 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python / Django additions in future weeks
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
